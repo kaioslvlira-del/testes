@@ -2,10 +2,10 @@
 
 Esse projeto foi desenvolvido com as seguintes tecnologias:
 
--- HTML e CSS
--- JavaScript
--- Git e GitHub
--- Figma
+- HTML e CSS
+- JavaScript
+- Git e GitHub
+- Figma
 
 ## Descrição
 
